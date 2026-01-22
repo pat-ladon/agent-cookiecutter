@@ -1,0 +1,10 @@
+date,region,product,units,revenue
+2025-12-01,NA,Widget,120,2400
+2025-12-02,EU,Widget,95,1900
+2025-12-03,APAC,Widget,130,2600
+2025-12-01,NA,Gadget,80,3200
+2025-12-02,EU,Gadget,70,2800
+2025-12-03,APAC,Gadget,60,2400
+2025-12-01,NA,Doohickey,50,1250
+2025-12-02,EU,Doohickey,65,1625
+2025-12-03,APAC,Doohickey,55,1375
